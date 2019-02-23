@@ -11,4 +11,4 @@ Das Schließ- und Zugangssystem hat momentan folgende Merkmale:
 * kann mit einem WEB-Interface rudimentär administriert werden
 * Geschenkgutschein-Mitglieder werden 7-14 Tage vor Ablauf des Gutscheins daruf hingewiesen, dass der Gutschein demnächst ablaufen wird und gebeten reguläre Mitglieder zu werden
 * zum Endtermin eines Gutscheins wird das Mitglied ‚deaktiviert‘ und kann den RFID-Chip nicht mehr nutzen. Vorstand und Werkstattleiter werden informiert<br><br>
-**[Anleitung Einloggen](https://github.com/makerspace-wi/Entry_System/wiki/Anleitung-Ein--und-Ausloggen)**
+**[Anleitung Ein- und Ausloggen](https://github.com/makerspace-wi/Entry_System/wiki/Anleitung-Ein--und-Ausloggen)**
