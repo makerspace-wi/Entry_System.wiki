@@ -1,23 +1,26 @@
-## Ankunft -> einloggen: a) Tür ist geschlossen
-Zum ‘EINLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkennt das System den Chip, wird kurz mit einem 2-maligen Beep quittiert.
+## Ankunft -> einloggen: 
+### a) Tür ist geschlossen
+Zum ‘EINLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkennt das System den Chip, wird kurz mit einem 2-maligen Piepton quittiert.
 Konnte das System ohne Probleme einloggen, wird das auf dem Display angezeigt, z.B. „Lustig, Peter logged in” und die Türe wird kurzzeitig geöffnet – **dabei bitte unbedingt warten, bis der Motor den Riegel vollständig zurück gezogen hat und erst dann die Türe öffnen**.
 
-Falls dies nicht der Fall ist, bitte eine Minute warten und es noch einmal probieren!
+Falls was schief gelaufen ist, bitte eine Minute warten und es dann noch einmal probieren!
 
-## Ankunft -> einloggen: a) Tür ist offen
-Zum ‘EINLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkennt das System den Chip, wird kurz mit einem 2-maligen Beep quittiert. Konnte das System ohne Probleme einloggen, wird das auf dem Display angezeigt, z.B. „Lustig, Peter logged in”
+### b) Tür ist offen
+Zum ‘EINLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkennt das System den Chip, wird kurz mit einem 2-maligen Piepton quittiert. Konnte das System ohne Probleme einloggen, wird das auf dem Display angezeigt, z.B. „Lustig, Peter logged in”
 
-## Verlassen der Werkstatt -> ausloggen:
+## Verlassen der Werkstatt -> ausloggen: 
+### a) Tür ist geschlossen:
+ 
+Die Türe wird von innen durch kurzes drücken des grauen Wandtasters (links von der Tür) oder der kleinen schwarzen Taste am Motorzylinder geöffnet – im Notfall auch mechanisch am Knauf <br>**WICHTIG! – Beim Öffnen der Tür von innen, habt Ihr 30 Sekunden Zeit zum ausloggen, wenn Ihr das Objekt verlassen wollt**. Der RFID-Reader erinnert beim Verlassen des Objektes mit dem bereits bekannten dreimaligen PIEP-Ton an das Ausloggen.
 
-a) Tür ist geschlossen Die Türe wird von innen durch kurzes drücken des grauen Wandtasters (links von der Tür) oder der kleinen schwarzen Taste am Motorzylinder geöffnet – im Notfall (Stromausfall) auch mechanisch am Knauf WICHTIG! – Beim Öffnen der Tür von innen, habt Ihr 30 Sekunden Zeit zum ausloggen, wenn Ihr das Objekt verlassen wollt. Der RFID-Reader erinnert beim Verlassen des Objektes mit dem bereits bekannten dreimaligen PIEP-Ton.
+Zum ‘AUSLOGGEN’ den RFID-Chip innerhalb 30 Sekunden – _auf dem Display werden die verbleibenden Sekunden angezeigt_ – an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. 
+Erkannte das System den Chip, wird kurz mit einem 2-maligen Piepton quittiert und das Display zeigt z.B. „Lustig, Peter logged out”.
 
-Zum ‘AUSLOGGEN’ den RFID-Chip innerhalb 30 Sekunden – auf dem Display werden die verbleibenden Sekunden angezeigt – an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Konnte das System ohne Probleme ausloggen, zeigt das Display z.B. „Lustig, Peter logged out”.
+### b) Tür wird offen gehalten 
+Zum ‘AUSLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkannte das System den Chip, wird kurz mit einem 2-maligen Piepton quittiert und das Display zeigt z.B. „Lustig, Peter logged out”.
+### Wichtige Hinweise
+Wenn ihr das Objekt zu einer Zigarettenpause oder um was draußen zu erledigen verlasst (Ihr seid „eingeloggt”) **bitte unbedingt die 30 Sekunden verstreichen lassen**! Wenn ihr dann den Chip an das Lesegerät haltet und den Signalton/LED-Farbwechsel abwartet, wird diese einfach nur geöffnet und das Display zeigt z.B. „Lustig, Peter Door reopened” (auch hier wird bei erkannter UID mit 2-maligem Piepton quittiert).
 
-b) Tür wird offen gehalten Zum ‘AUSLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Konnte das System ohne Probleme ausloggen, zeigt das Display z.B. „Lustig, Peter logged out”. 
-Wichtige Hinweise
+Bitte NICHT mehr die Türe längere Zeit – z.B. durch die Gummimatte offen halten. Zu unserer Sicherheit sollte die Türe immer verschlossen sein. Steht die Tür zu lange offen, wird das Lesegerät ständig, nervig piepen.
 
-Wenn ihr das Objekt zu einer Zigarettenpause oder um was draußen zu erledigen verlasst (Ihr seid „eingeloggt”) bitte unbedingt die 30 Sekunden verstreichen lassen! Wenn ihr dann den Chip an das Lesegerät haltet und den Signalton/LED-Farbwechsel abwartet, wird diese einfach nur geöffnet und das Display zeigt z.B. „Lustig, Peter Door reopened”
-
-Bitte NICHT mehr die Türe längere Zeit – z.B. durch die Gummimatte offen halten. Zu unserer Sicherheit sollte die Türe immer verschlossen sein.
-
-Schlusswort: Dank konstruktiver Kritik und Rückmeldungen von unseren Mitgliedern arbeitet das zuständige Team permanent an möglichen Verbesserungen und pflegt diese in unregelmäßigen Abständen ein. Sich evtl. daraus ergebende Änderungen in der Anwendung werden den Mitgliedern zeitnah mitgeteilt.
+Schlusswort: Dank konstruktiver Kritik und Rückmeldungen von unseren Mitgliedern arbeitet das zuständige Team permanent an möglichen Verbesserungen und pflegt diese in unregelmäßigen Abständen ein. <br>Sich evtl. daraus ergebende Änderungen in der Anwendung werden den Mitgliedern zeitnah mitgeteilt.
