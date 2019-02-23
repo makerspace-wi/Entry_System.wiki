@@ -10,4 +10,4 @@ Das Schließ- und Zugangssystem hat momentan folgende Merkmale:
 * Tür kann für Veranstaltungen X-Stunden dauerhaft geöffnet werden
 * kann mit einem WEB-Interface rudimentär administriert werden
 
-[Anleitung Einloggen](https://github.com/makerspace-wi/Entry_System/wiki/Home/_edit)
+* [Anleitung Einloggen](https://github.com/makerspace-wi/Entry_System/wiki/Anleitung-Einloggen)
