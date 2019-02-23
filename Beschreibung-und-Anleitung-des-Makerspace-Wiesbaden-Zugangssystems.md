@@ -9,5 +9,6 @@ Das Schließ- und Zugangssystem hat momentan folgende Merkmale:
 * Administratoren können die Türe nach Absprache auch ferngesteuert öffnen 
 * Tür kann für Veranstaltungen X-Stunden dauerhaft geöffnet werden
 * kann mit einem WEB-Interface rudimentär administriert werden
-
-* [Anleitung Einloggen](https://github.com/makerspace-wi/Entry_System/wiki/Anleitung-Einloggen)
+* Geschenkgutschein-Mitglieder werden 7-14 Tage vor Ablauf des Gutscheins daruf hingewiesen, dass der Gutschein demnächst ablaufen wird und gebeten reguläre Mitglieder zu werden
+* zum Endtermin eines Gutscheins wird das Mitglied ‚deaktiviert‘ und kann den RFID-Chip nicht mehr nutzen. Vorstand und Werkstattleiter werden informiert<br><br>
+**[Anleitung Einloggen](https://github.com/makerspace-wi/Entry_System/wiki/Anleitung-Einloggen)**
