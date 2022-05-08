@@ -2,7 +2,7 @@
 
 * Das Schließsystem öffnet die Türe nur, wenn auch im Reservierungssystem für das jeweilige Mitglied eine aktuelle Reservierung vor liegt. Dabei ist der Zugang bereits 15 Minuten vor der reservierten Zeit möglich.
 * Ist der Zugang limitiert (z.B. durch Corona Beschränkungen) verweigert das Zugangssystem den Zugang, wenn die maximale Teilnehmerzahl überschritten ist. Diese Prüfung ist momentan nicht aktiv.
-* Seit 2022 ist nun auch der Zugang ohne Reservierung mit einem PIN-Code möglich. Den vom System zufällig generierten 4-stellige Zahlencode findet ihr in eurem Mitgliederbereich unter `Einstellungen`. Wird ein Chip ohne zugehörige Reservierung an das Lesegerät gehalten, erkennt das System das und fordert auf den 4-stelligen Pin-Code einzugeben. Ist dieser korrekt am Lesegerät eingegeben, wird die Türe geöffnet.
+* Seit 2022 ist nun auch der Zugang ohne Reservierung mit einem PIN-Code möglich. Den vom System zufällig generierten 4-stellige Zahlencode findet ihr in eurem Mitgliederbereich unter `Einstellungen`. Wird ein Chip ohne zugehörige Reservierung an das Lesegerät gehalten, erkennt das System das und fordert auf, den 4-stelligen Pin-Code einzugeben. Ist dieser korrekt am Lesegerät eingegeben, wird die Türe geöffnet.
 ## Ankunft -> einloggen: 
 ### a) Tür ist geschlossen
 Zum ‘EINLOGGEN’ den RFID-Chip an das Lesegerät halten und den Signalton/LED-Farbwechsel abwarten – dann den Chip wieder entfernen. Erkennt das System den Chip, wird kurz mit einem 2-maligen Piepton quittiert.
