@@ -1,4 +1,4 @@
-##Achtung! Folgende Änderungen wurden 2019 bis 2022 eingeführt und sind aktuell aktiviert:
+## Achtung! Folgende Änderungen wurden 2019 bis 2022 eingeführt und sind aktuell aktiviert:
 
 * Das Schließsystem öffnet die Türe nur, wenn auch im Reservierungssystem für das jeweilige Mitglied eine aktuelle Reservierung vor liegt. Dabei ist der Zugang bereis 15 Minuten vor der reservierten Zeit möglich.
 * Ist der Zugang limitiert (z.B. durch Corona Beschränkungen) verweigert das Zugangssystem den Zugang, wenn die maximale Teilnehmerzahl überschritten ist. Diese Prüfung ist momentan nicht aktiv.
